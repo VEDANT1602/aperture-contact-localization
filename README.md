@@ -8,7 +8,7 @@ All starts used one ellipse and a 0.25 mm center tolerance. Under the 1.8 s dead
 
 From the repository root, run `python -m pip install -r study/requirements.txt` in the [documented Python environment](study/README.md), then `python study/verify.py`. The check covers four-contact ambiguity, noiseless centers, and the current timing tables. The root-level solver belongs to the earlier four-contact experiment.
 
-Worked geometry example by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
+Worked geometry example by Vedant Thaker. [Edition history](study/PREPARATION.md) · [Technical-report catalog](https://github.com/VEDANT1602/research-library/blob/main/CATALOG.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
